@@ -1,15 +1,15 @@
 {
   "OKAN-SOFTWARE/Doc2FAQ": {
     "lines": {
-      "CSS": 238,
-      "HTML": 260,
+      "CSS": 249,
+      "HTML": 267,
       "Java": 1603,
-      "JavaScript": 2212,
+      "JavaScript": 2443,
       "Shell": 64,
       "XML": 81
     },
     "rules": 2,
-    "sha": "9b74a65ef17afa382265a23a7fa02c1d2ac7892c"
+    "sha": "425161948b2f450be6bd8ed59d67fbdcbd1298f1"
   },
   "OKAN-SOFTWARE/DriveBench": {
     "lines": {
