@@ -94,6 +94,7 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 <!-- RECENT:START -->
 | Recent activity | Details |
 | :--- | :--- |
+| Opened PR in [OKAN-SOFTWARE/Doc2FAQ](https://github.com/OKAN-SOFTWARE/Doc2FAQ) | [Pull request](https://github.com/OKAN-SOFTWARE/Doc2FAQ/pull/25) |
 | Commented in [actions/setup-node](https://github.com/actions/setup-node) | [fix: improve diagnostics for missing Linux libraries](https://github.com/actions/setup-node/issues/1656) |
 | Pushed code in [OKAN-SOFTWARE/setup-node](https://github.com/OKAN-SOFTWARE/setup-node) | Branch fix/1651-missing-library-diagnostics |
 | Commented in [microsoft/vscode](https://github.com/microsoft/vscode) | [fix\(server\): avoid null-byte warnings during Linux glibc checks](https://github.com/microsoft/vscode/issues/344845) |
@@ -101,7 +102,6 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 | Commented in [microsoft/pyright](https://github.com/microsoft/pyright) | [Fix false uninitialized variable diagnostic for dataclass KW\_ONLY separator](https://github.com/microsoft/pyright/issues/11944) |
 | Commented in [google/adk-web](https://github.com/google/adk-web) | [fix\(chat\): persist session state edits on save](https://github.com/google/adk-web/issues/556) |
 | Commented in [aws/aws-cdk](https://github.com/aws/aws-cdk) | [fix\(core\): skip default validation when context is unresolved](https://github.com/aws/aws-cdk/issues/39560) |
-| Commented in [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | [Fix ARM NEON VQABS and VQNEG instruction decoding](https://github.com/NationalSecurityAgency/ghidra/issues/10114) |
 <!-- RECENT:END -->
 
 ## Languages & Toolkit
