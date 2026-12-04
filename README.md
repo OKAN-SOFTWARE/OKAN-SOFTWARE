@@ -94,14 +94,14 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 <!-- RECENT:START -->
 | Recent activity | Details |
 | :--- | :--- |
+| Commented in [encode/httpx](https://github.com/encode/httpx) | [bugfix for zstd decompressobj reuse](https://github.com/encode/httpx/issues/3697) |
+| Commented in [django/django](https://github.com/django/django) | [Fixed #37319 -- Omitted compressing responses that cannot contain body](https://github.com/django/django/issues/22202) |
+| Commented in [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | [fix\(ebs\): validate IOPS-to-volume-size ratios](https://github.com/aws-cloudformation/cfn-lint/issues/4974) |
+| Commented in [MicrosoftDocs/PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs) | [Clarify ScriptBlock support in ConstrainedLanguage mode](https://github.com/MicrosoftDocs/PowerShell-Docs/issues/13370) |
+| Commented in [microsoft/pyright](https://github.com/microsoft/pyright) | [Fix false uninitialized variable diagnostic for dataclass KW\_ONLY separator](https://github.com/microsoft/pyright/issues/11944) |
 | Pushed code in [OKAN-SOFTWARE/Doc2FAQ](https://github.com/OKAN-SOFTWARE/Doc2FAQ) | Branch main |
 | Commented in [actions/setup-node](https://github.com/actions/setup-node) | [fix: improve diagnostics for missing Linux libraries](https://github.com/actions/setup-node/issues/1656) |
 | Pushed code in [OKAN-SOFTWARE/setup-node](https://github.com/OKAN-SOFTWARE/setup-node) | Branch fix/1651-missing-library-diagnostics |
-| Commented in [microsoft/vscode](https://github.com/microsoft/vscode) | [fix\(server\): avoid null-byte warnings during Linux glibc checks](https://github.com/microsoft/vscode/issues/344845) |
-| Commented in [google/adk-python](https://github.com/google/adk-python) | [fix\(code-executors\): preserve hard-linked output files \(#7906\)](https://github.com/google/adk-python/issues/7932) |
-| Commented in [microsoft/pyright](https://github.com/microsoft/pyright) | [Fix false uninitialized variable diagnostic for dataclass KW\_ONLY separator](https://github.com/microsoft/pyright/issues/11944) |
-| Commented in [google/adk-web](https://github.com/google/adk-web) | [fix\(chat\): persist session state edits on save](https://github.com/google/adk-web/issues/556) |
-| Commented in [aws/aws-cdk](https://github.com/aws/aws-cdk) | [fix\(core\): skip default validation when context is unresolved](https://github.com/aws/aws-cdk/issues/39560) |
 <!-- RECENT:END -->
 
 ## Languages & Toolkit
