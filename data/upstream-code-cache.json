@@ -209,6 +209,17 @@
     "languages": [],
     "frameworks": []
   },
+  "https://api.github.com/repos/conductor-oss/conductor/pulls/1784": {
+    "repo": "conductor-oss/conductor",
+    "number": 1784,
+    "merged_at": "2026-12-03T13:05:16Z",
+    "additions": 45,
+    "deletions": 2,
+    "languages": [
+      "Java"
+    ],
+    "frameworks": []
+  },
   "https://api.github.com/repos/ftery0/ai-profile-switch/pulls/28": {
     "repo": "ftery0/ai-profile-switch",
     "number": 28,
