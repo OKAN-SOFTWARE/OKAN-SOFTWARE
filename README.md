@@ -94,6 +94,7 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 <!-- RECENT:START -->
 | Recent activity | Details |
 | :--- | :--- |
+| Commented in [prettier/prettier](https://github.com/prettier/prettier) | [Count tabs as \`tabWidth\` when measuring printed text](https://github.com/prettier/prettier/issues/20382) |
 | Commented in [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | [fix\(rds\): only mark a shortened EngineVersion prefix deprecated when no available version remains under it](https://github.com/aws-cloudformation/cfn-lint/issues/4931) |
 | Pushed code in [OKAN-SOFTWARE/beets](https://github.com/OKAN-SOFTWARE/beets) | Branch fix/mbpseudo-per-track-aliases-7125 |
 | Commented in [encode/httpx](https://github.com/encode/httpx) | [bugfix for zstd decompressobj reuse](https://github.com/encode/httpx/issues/3697) |
@@ -101,7 +102,6 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 | Commented in [MicrosoftDocs/PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs) | [Clarify ScriptBlock support in ConstrainedLanguage mode](https://github.com/MicrosoftDocs/PowerShell-Docs/issues/13370) |
 | Commented in [microsoft/pyright](https://github.com/microsoft/pyright) | [Fix false uninitialized variable diagnostic for dataclass KW\_ONLY separator](https://github.com/microsoft/pyright/issues/11944) |
 | Pushed code in [OKAN-SOFTWARE/Doc2FAQ](https://github.com/OKAN-SOFTWARE/Doc2FAQ) | Branch main |
-| Commented in [actions/setup-node](https://github.com/actions/setup-node) | [fix: improve diagnostics for missing Linux libraries](https://github.com/actions/setup-node/issues/1656) |
 <!-- RECENT:END -->
 
 ## Languages & Toolkit
