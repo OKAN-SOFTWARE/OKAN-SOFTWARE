@@ -97,11 +97,11 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 | Commented in [prettier/prettier](https://github.com/prettier/prettier) | [Count tabs as \`tabWidth\` when measuring printed text](https://github.com/prettier/prettier/issues/20382) |
 | Commented in [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | [fix\(rds\): only mark a shortened EngineVersion prefix deprecated when no available version remains under it](https://github.com/aws-cloudformation/cfn-lint/issues/4931) |
 | Pushed code in [OKAN-SOFTWARE/beets](https://github.com/OKAN-SOFTWARE/beets) | Branch fix/mbpseudo-per-track-aliases-7125 |
+| Pushed code in [OKAN-SOFTWARE/super-productivity](https://github.com/OKAN-SOFTWARE/super-productivity) | Branch feat/9659-appimage-delta-updates |
 | Commented in [encode/httpx](https://github.com/encode/httpx) | [bugfix for zstd decompressobj reuse](https://github.com/encode/httpx/issues/3697) |
 | Commented in [django/django](https://github.com/django/django) | [Fixed #37319 -- Omitted compressing responses that cannot contain body](https://github.com/django/django/issues/22202) |
 | Commented in [MicrosoftDocs/PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs) | [Clarify ScriptBlock support in ConstrainedLanguage mode](https://github.com/MicrosoftDocs/PowerShell-Docs/issues/13370) |
 | Pushed code in [OKAN-SOFTWARE/cfn-lint](https://github.com/OKAN-SOFTWARE/cfn-lint) | Branch fix/ebs-iops-ratio-4897 |
-| Commented in [microsoft/pyright](https://github.com/microsoft/pyright) | [Fix false uninitialized variable diagnostic for dataclass KW\_ONLY separator](https://github.com/microsoft/pyright/issues/11944) |
 <!-- RECENT:END -->
 
 ## Languages & Toolkit
