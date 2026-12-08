@@ -61,7 +61,7 @@ Practical projects I built and maintain, ordered by **most recently updated**. T
 I contribute focused bug fixes, regression tests, CI improvements, and documentation to upstream projects. The counts below distinguish PRs opened, merged, and still under review.
 
 <!-- ACTIVITY:START -->
-**Last profile update: Dec 07, 2026 at 4:50 AM EST**
+**Last profile update: Dec 07, 2026 at 9:58 PM EST**
 
 **1 opened · 9 merged · 24 open now · 7 upstream repositories**
 
@@ -141,7 +141,7 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 <!-- UPSTREAM_CODE:START -->
 ### 🟢 UPSTREAM CONTRIBUTIONS // MERGED PRS
 
-**48 merged PRs** · **+5,041 lines added** · **−1,025 lines removed**
+**47 merged PRs** · **+4,817 lines added** · **−1,021 lines removed**
 
 | Upstream repository | Merged pull request | Added | Removed | Languages / Frameworks |
 | :--- | :--- | ---: | ---: | :--- |

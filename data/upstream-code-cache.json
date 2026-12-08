@@ -532,16 +532,5 @@
     "frameworks": [
       "Vitest"
     ]
-  },
-  "https://api.github.com/repos/theluckystrike/tab-suspender-chrome-extension/pulls/21": {
-    "repo": "theluckystrike/tab-suspender-chrome-extension",
-    "number": 21,
-    "merged_at": "2026-10-28T02:17:36Z",
-    "additions": 224,
-    "deletions": 4,
-    "languages": [
-      "JavaScript"
-    ],
-    "frameworks": []
   }
 }
