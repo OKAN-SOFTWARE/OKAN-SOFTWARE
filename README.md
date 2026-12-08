@@ -61,9 +61,9 @@ Practical projects I built and maintain, ordered by **most recently updated**. T
 I contribute focused bug fixes, regression tests, CI improvements, and documentation to upstream projects. The counts below distinguish PRs opened, merged, and still under review.
 
 <!-- ACTIVITY:START -->
-**Last profile update: Dec 07, 2026 at 9:58 PM EST**
+**Last profile update: Dec 08, 2026 at 11:42 AM EST**
 
-**1 opened · 9 merged · 24 open now · 7 upstream repositories**
+**1 opened · 9 merged · 23 open now · 7 upstream repositories**
 
 ### Latest upstream work
 
@@ -84,7 +84,7 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 
 <sub>The upstream counters record PR openings and merges—not commits or fork creation. The open count includes drafts across all dates. Private work and my own repositories are excluded. Counts do not imply approval or passing CI. [How this updates](./PROFILE.md)</sub>
 
-<!-- ACTIVITY:SNAPSHOT:99d6a8380f169a4e16fb4632f9906af7072906f205a74a2239d8a0bef8885cd8 -->
+<!-- ACTIVITY:SNAPSHOT:21e79f1fc8f70464ba2ce3c13b6305dba13d5c5c395c4c63ab3d4bfc664bff84 -->
 <!-- ACTIVITY:END -->
 
 ## Recent Activity
