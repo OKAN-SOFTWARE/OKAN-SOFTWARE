@@ -49,9 +49,9 @@ Practical projects I built and maintain, ordered by **most recently updated**. T
 
 | | |
 | :--- | :--- |
-| <a href="https://github.com/OKAN-SOFTWARE/Doc2FAQ"><img src="./assets/ember/projects/Doc2FAQ.svg" width="100%" alt="Doc2FAQ project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/DriveBench"><img src="./assets/ember/projects/DriveBench.svg" width="100%" alt="DriveBench project summary with up to three source languages" /></a> |
-| <a href="https://github.com/OKAN-SOFTWARE/mole-meadow"><img src="./assets/ember/projects/mole-meadow.svg" width="100%" alt="mole-meadow project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/TokenWise"><img src="./assets/ember/projects/TokenWise.svg" width="100%" alt="TokenWise project summary with up to three source languages" /></a> |
-| <a href="https://github.com/OKAN-SOFTWARE/LaunchNotes"><img src="./assets/ember/projects/LaunchNotes.svg" width="100%" alt="LaunchNotes project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/Python-CLI-App"><img src="./assets/ember/projects/Python-CLI-App.svg" width="100%" alt="Python-CLI-App project summary with up to three source languages" /></a> |
+| <a href="https://github.com/OKAN-SOFTWARE/DomainFinder"><img src="./assets/ember/projects/DomainFinder.svg" width="100%" alt="DomainFinder project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/Doc2FAQ"><img src="./assets/ember/projects/Doc2FAQ.svg" width="100%" alt="Doc2FAQ project summary with up to three source languages" /></a> |
+| <a href="https://github.com/OKAN-SOFTWARE/DriveBench"><img src="./assets/ember/projects/DriveBench.svg" width="100%" alt="DriveBench project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/mole-meadow"><img src="./assets/ember/projects/mole-meadow.svg" width="100%" alt="mole-meadow project summary with up to three source languages" /></a> |
+| <a href="https://github.com/OKAN-SOFTWARE/TokenWise"><img src="./assets/ember/projects/TokenWise.svg" width="100%" alt="TokenWise project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/LaunchNotes"><img src="./assets/ember/projects/LaunchNotes.svg" width="100%" alt="LaunchNotes project summary with up to three source languages" /></a> |
 
 <p align="center"><a href="https://github.com/OKAN-SOFTWARE?tab=repositories"><strong>Browse all original projects ↗</strong></a></p>
 <!-- MATRIX_PROJECTS:END -->
@@ -61,7 +61,7 @@ Practical projects I built and maintain, ordered by **most recently updated**. T
 I contribute focused bug fixes, regression tests, CI improvements, and documentation to upstream projects. The counts below distinguish PRs opened, merged, and still under review.
 
 <!-- ACTIVITY:START -->
-**Last profile update: Dec 11, 2026 at 1:36 AM EST**
+**Last profile update: Dec 11, 2026 at 9:28 PM EST**
 
 **0 opened · 5 merged · 23 open now · 5 upstream repositories**
 
@@ -119,23 +119,23 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 <!-- CODE_MATRIX:START -->
 ### 🟢 OKAN'S CODE STATS // LIVE UPDATES
 
-**TOTAL LINES OF CODE: 10,472**
+**TOTAL LINES OF CODE: 11,273**
 
 | Language | Lines | Share | Distribution |
 | :--- | ---: | ---: | :--- |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="18" height="18" alt="" /> **JavaScript** | 4,372 | **41.75%** | 🟩🟩🟩🟩🟩⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="18" height="18" alt="" /> **Python** | 2,607 | **24.89%** | 🟩🟩🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="18" height="18" alt="" /> **Java** | 1,958 | **18.70%** | 🟩🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="18" height="18" alt="" /> **HTML** | 890 | **8.50%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="18" height="18" alt="" /> **CSS** | 273 | **2.61%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="18" height="18" alt="" /> **TypeScript** | 160 | **1.53%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xml/xml-original.svg" width="18" height="18" alt="" /> **XML** | 95 | **0.91%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="18" height="18" alt="" /> **Shell** | 64 | **0.61%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="18" height="18" alt="" /> **Rust** | 44 | **0.42%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="18" height="18" alt="" /> **Dockerfile** | 9 | **0.09%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="18" height="18" alt="" /> **JavaScript** | 4,372 | **38.78%** | 🟩🟩🟩🟩🟩⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="18" height="18" alt="" /> **Python** | 3,408 | **30.23%** | 🟩🟩🟩🟩⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="18" height="18" alt="" /> **Java** | 1,958 | **17.37%** | 🟩🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="18" height="18" alt="" /> **HTML** | 890 | **7.89%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="18" height="18" alt="" /> **CSS** | 273 | **2.42%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="18" height="18" alt="" /> **TypeScript** | 160 | **1.42%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xml/xml-original.svg" width="18" height="18" alt="" /> **XML** | 95 | **0.84%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="18" height="18" alt="" /> **Shell** | 64 | **0.57%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="18" height="18" alt="" /> **Rust** | 44 | **0.39%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="18" height="18" alt="" /> **Dockerfile** | 9 | **0.08%** | 🟩⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛ |
 
 <sub>Automatically checked every 15 minutes · Public original repositories · Nonblank source lines (including comments) · Dependencies, generated files, and binaries excluded · Tiny nonzero shares show one green cell</sub>
-<!-- ORIGINAL_REPOS:10 -->
+<!-- ORIGINAL_REPOS:11 -->
 <!-- CODE_MATRIX:END -->
 
 <!-- UPSTREAM_CODE:START -->

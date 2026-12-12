@@ -11,6 +11,13 @@
     "rules": 2,
     "sha": "425161948b2f450be6bd8ed59d67fbdcbd1298f1"
   },
+  "OKAN-SOFTWARE/DomainFinder": {
+    "lines": {
+      "Python": 801
+    },
+    "rules": 2,
+    "sha": "5d0b7f5c7885220bbc986f147d7ba06ca79d0511"
+  },
   "OKAN-SOFTWARE/DriveBench": {
     "lines": {
       "CSS": 3,
