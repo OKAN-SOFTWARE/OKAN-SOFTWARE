@@ -49,9 +49,9 @@ Practical projects I built and maintain, ordered by **most recently updated**. T
 
 | | |
 | :--- | :--- |
-| <a href="https://github.com/OKAN-SOFTWARE/DomainFinder"><img src="./assets/ember/projects/DomainFinder.svg" width="100%" alt="DomainFinder project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/Doc2FAQ"><img src="./assets/ember/projects/Doc2FAQ.svg" width="100%" alt="Doc2FAQ project summary with up to three source languages" /></a> |
-| <a href="https://github.com/OKAN-SOFTWARE/DriveBench"><img src="./assets/ember/projects/DriveBench.svg" width="100%" alt="DriveBench project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/mole-meadow"><img src="./assets/ember/projects/mole-meadow.svg" width="100%" alt="mole-meadow project summary with up to three source languages" /></a> |
-| <a href="https://github.com/OKAN-SOFTWARE/TokenWise"><img src="./assets/ember/projects/TokenWise.svg" width="100%" alt="TokenWise project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/LaunchNotes"><img src="./assets/ember/projects/LaunchNotes.svg" width="100%" alt="LaunchNotes project summary with up to three source languages" /></a> |
+| <a href="https://github.com/OKAN-SOFTWARE/HiddenSecrets"><img src="./assets/ember/projects/HiddenSecrets.svg" width="100%" alt="HiddenSecrets project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/DomainFinder"><img src="./assets/ember/projects/DomainFinder.svg" width="100%" alt="DomainFinder project summary with up to three source languages" /></a> |
+| <a href="https://github.com/OKAN-SOFTWARE/Doc2FAQ"><img src="./assets/ember/projects/Doc2FAQ.svg" width="100%" alt="Doc2FAQ project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/DriveBench"><img src="./assets/ember/projects/DriveBench.svg" width="100%" alt="DriveBench project summary with up to three source languages" /></a> |
+| <a href="https://github.com/OKAN-SOFTWARE/mole-meadow"><img src="./assets/ember/projects/mole-meadow.svg" width="100%" alt="mole-meadow project summary with up to three source languages" /></a> | <a href="https://github.com/OKAN-SOFTWARE/TokenWise"><img src="./assets/ember/projects/TokenWise.svg" width="100%" alt="TokenWise project summary with up to three source languages" /></a> |
 
 <p align="center"><a href="https://github.com/OKAN-SOFTWARE?tab=repositories"><strong>Browse all original projects ↗</strong></a></p>
 <!-- MATRIX_PROJECTS:END -->
@@ -94,6 +94,7 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 <!-- RECENT:START -->
 | Recent activity | Details |
 | :--- | :--- |
+| Published release in [OKAN-SOFTWARE/HiddenSecrets](https://github.com/OKAN-SOFTWARE/HiddenSecrets) | v1.0.0 |
 | Published release in [OKAN-SOFTWARE/DomainFinder](https://github.com/OKAN-SOFTWARE/DomainFinder) | v3.0.0 |
 | Commented in [prettier/prettier](https://github.com/prettier/prettier) | [Count tabs as \`tabWidth\` when measuring printed text](https://github.com/prettier/prettier/issues/20382) |
 | Commented in [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | [fix\(rds\): only mark a shortened EngineVersion prefix deprecated when no available version remains under it](https://github.com/aws-cloudformation/cfn-lint/issues/4931) |
@@ -101,7 +102,6 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 | Pushed code in [OKAN-SOFTWARE/super-productivity](https://github.com/OKAN-SOFTWARE/super-productivity) | Branch feat/9659-appimage-delta-updates |
 | Commented in [encode/httpx](https://github.com/encode/httpx) | [bugfix for zstd decompressobj reuse](https://github.com/encode/httpx/issues/3697) |
 | Commented in [django/django](https://github.com/django/django) | [Fixed #37319 -- Omitted compressing responses that cannot contain body](https://github.com/django/django/issues/22202) |
-| Commented in [MicrosoftDocs/PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs) | [Clarify ScriptBlock support in ConstrainedLanguage mode](https://github.com/MicrosoftDocs/PowerShell-Docs/issues/13370) |
 <!-- RECENT:END -->
 
 ## Languages & Toolkit
