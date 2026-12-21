@@ -30,6 +30,15 @@
     "rules": 2,
     "sha": "ba6ce3d4828a0a6427248ba155b0365eb9625beb"
   },
+  "OKAN-SOFTWARE/HiddenSecrets": {
+    "lines": {
+      "CSS": 301,
+      "HTML": 1607,
+      "JavaScript": 1032
+    },
+    "rules": 2,
+    "sha": "13be460259fe8973e8b931272aed76ce6996e3b9"
+  },
   "OKAN-SOFTWARE/LaunchNotes": {
     "lines": {
       "CSS": 1,
