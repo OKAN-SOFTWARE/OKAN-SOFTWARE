@@ -61,7 +61,7 @@ Practical projects I built and maintain, ordered by **most recently updated**. T
 I contribute focused bug fixes, regression tests, CI improvements, and documentation to upstream projects. The counts below distinguish PRs opened, merged, and still under review.
 
 <!-- ACTIVITY:START -->
-**Last profile update: Dec 28, 2026 at 10:42 PM EST**
+**Last profile update: Dec 29, 2026 at 8:31 AM EST**
 
 **0 opened · 1 merged · 22 open now · 1 upstream repositories**
 
@@ -149,7 +149,7 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 | [slidevjs/slidev](https://github.com/slidevjs/slidev) | [#2803](https://github.com/slidevjs/slidev/pull/2803) | +128 | −52 | TypeScript, Vitest |
 | [apache/maven-surefire](https://github.com/apache/maven-surefire) | [#3567](https://github.com/apache/maven-surefire/pull/3567) | +104 | −0 | Java, JUnit |
 | [java-native-access/jna](https://github.com/java-native-access/jna) | [#1750](https://github.com/java-native-access/jna/pull/1750) | +29 | −1 | Java |
-| [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | [#1042](https://github.com/JetBrains/thinkrail/pull/1042) | +141 | −55 | TypeScript |
+| [thinkrail/thinkrail](https://github.com/thinkrail/thinkrail) | [#1042](https://github.com/thinkrail/thinkrail/pull/1042) | +141 | −55 | TypeScript |
 
 <sub>Automatically refreshed · Public merged PRs in other owners' repositories · Entire PR diff additions/deletions, not unique lines personally authored · May include tests, generated files, or other contributors' changes · Languages from added source files; frameworks only from added imports · Excluded from Code Stats language percentages</sub>
 <!-- UPSTREAM_CODE:END -->
