@@ -187,6 +187,19 @@
     "languages": [],
     "frameworks": []
   },
+  "https://api.github.com/repos/aws-cloudformation/cfn-lint/pulls/4938": {
+    "repo": "aws-cloudformation/cfn-lint",
+    "number": 4938,
+    "merged_at": "2026-12-30T18:55:10Z",
+    "additions": 118,
+    "deletions": 0,
+    "languages": [
+      "Python"
+    ],
+    "frameworks": [
+      "pytest"
+    ]
+  },
   "https://api.github.com/repos/conductor-oss/conductor/pulls/1784": {
     "repo": "conductor-oss/conductor",
     "number": 1784,
