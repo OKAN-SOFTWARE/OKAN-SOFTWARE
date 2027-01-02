@@ -61,30 +61,30 @@ Practical projects I built and maintain, ordered by **most recently updated**. T
 I contribute focused bug fixes, regression tests, CI improvements, and documentation to upstream projects. The counts below distinguish PRs opened, merged, and still under review.
 
 <!-- ACTIVITY:START -->
-**Last profile update: Jan 01, 2027 at 12:24 PM EST**
+**Last profile update: Jan 01, 2027 at 8:58 PM EST**
 
-**0 opened · 3 merged · 20 open now · 2 upstream repositories**
+**0 opened · 4 merged · 19 open now · 3 upstream repositories**
 
 ### Latest upstream work
 
 | State | Contribution | Repository |
 | :--- | :--- | :--- |
+| 🟣 Merged | [fix(cli): handle output write failures consistently · #4](https://github.com/veerjain-1/agent-guard-eval/pull/4) | [veerjain-1/agent-guard-eval](https://github.com/veerjain-1/agent-guard-eval) |
+| 🟢 Open | [fix(mbpseudo): resolve artist aliases per track · #7140](https://github.com/beetbox/beets/pull/7140) | [beetbox/beets](https://github.com/beetbox/beets) |
 | 🟢 Open | [feat(linux): enable AppImage delta updates (#9659) · #11226](https://github.com/super-productivity/super-productivity/pull/11226) | [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) |
 | 🟣 Merged | [fix(ebs): validate IOPS-to-volume-size ratios · #4974](https://github.com/aws-cloudformation/cfn-lint/pull/4974) | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) |
 | 🟢 Open | [fix(E2002): reject misspelled parameter types in wrappers · #4935](https://github.com/aws-cloudformation/cfn-lint/pull/4935) | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) |
 | 🟣 Merged | [fix(E3671): validate EC2 volume IOPS limits · #4938](https://github.com/aws-cloudformation/cfn-lint/pull/4938) | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) |
 | 🟢 Open | [fix: improve diagnostics for missing Linux libraries · #1656](https://github.com/actions/setup-node/pull/1656) | [actions/setup-node](https://github.com/actions/setup-node) |
 | 🟢 Open | [fix(data): harden CSV health checks · #2388](https://github.com/microsoft/qlib/pull/2388) | [microsoft/qlib](https://github.com/microsoft/qlib) |
-| 🟢 Open | [fix(mbpseudo): resolve artist aliases per track · #7140](https://github.com/beetbox/beets/pull/7140) | [beetbox/beets](https://github.com/beetbox/beets) |
 | 🟢 Open | [Fix false uninitialized variable diagnostic for dataclass KW\_ONLY separator · #11944](https://github.com/microsoft/pyright/pull/11944) | [microsoft/pyright](https://github.com/microsoft/pyright) |
 | 🟢 Open | [Clarify ScriptBlock support in ConstrainedLanguage mode · #13370](https://github.com/MicrosoftDocs/PowerShell-Docs/pull/13370) | [MicrosoftDocs/PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs) |
-| 🟣 Merged | [Update Appx manifest to not allow updates while PS7 is running · #28275](https://github.com/PowerShell/PowerShell/pull/28275) | [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) |
 
 [Explore open upstream PRs →](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3AOKAN-SOFTWARE+-user%3AOKAN-SOFTWARE+is%3Aopen+sort%3Aupdated-desc) · [Merged upstream PRs →](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3AOKAN-SOFTWARE+-user%3AOKAN-SOFTWARE+is%3Amerged+sort%3Aupdated-desc)
 
 <sub>The upstream counters record PR openings and merges—not commits or fork creation. The open count includes drafts across all dates. Private work and my own repositories are excluded. Counts do not imply approval or passing CI. [How this updates](./PROFILE.md)</sub>
 
-<!-- ACTIVITY:SNAPSHOT:fcb7f3562ff8d9d785081c9536b23ca1fdf2d3198aa551e5dbcd58dcd8ef0a9b -->
+<!-- ACTIVITY:SNAPSHOT:22689eea3a01a6cbf93d8b7cd8c15295f62408138c3f03f859149326e1cd37cb -->
 <!-- ACTIVITY:END -->
 
 ## Recent Activity
@@ -141,15 +141,15 @@ I contribute focused bug fixes, regression tests, CI improvements, and documenta
 <!-- UPSTREAM_CODE:START -->
 ### 🟢 UPSTREAM CONTRIBUTIONS // MERGED PRS
 
-**49 merged PRs** · **+5,218 lines added** · **−1,022 lines removed**
+**50 merged PRs** · **+5,367 lines added** · **−1,035 lines removed**
 
 | Upstream repository | Merged pull request | Added | Removed | Languages / Frameworks |
 | :--- | :--- | ---: | ---: | :--- |
+| [veerjain-1/agent-guard-eval](https://github.com/veerjain-1/agent-guard-eval) | [#4](https://github.com/veerjain-1/agent-guard-eval/pull/4) | +149 | −13 | Python, pytest |
 | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | [#4974](https://github.com/aws-cloudformation/cfn-lint/pull/4974) | +283 | −1 | Python, pytest |
 | [aws-cloudformation/cfn-lint](https://github.com/aws-cloudformation/cfn-lint) | [#4938](https://github.com/aws-cloudformation/cfn-lint/pull/4938) | +118 | −0 | Python, pytest |
 | [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | [#1784](https://github.com/conductor-oss/conductor/pull/1784) | +45 | −2 | Java |
 | [slidevjs/slidev](https://github.com/slidevjs/slidev) | [#2803](https://github.com/slidevjs/slidev/pull/2803) | +128 | −52 | TypeScript, Vitest |
-| [apache/maven-surefire](https://github.com/apache/maven-surefire) | [#3567](https://github.com/apache/maven-surefire/pull/3567) | +104 | −0 | Java, JUnit |
 
 <sub>Automatically refreshed · Public merged PRs in other owners' repositories · Entire PR diff additions/deletions, not unique lines personally authored · May include tests, generated files, or other contributors' changes · Languages from added source files; frameworks only from added imports · Excluded from Code Stats language percentages</sub>
 <!-- UPSTREAM_CODE:END -->
